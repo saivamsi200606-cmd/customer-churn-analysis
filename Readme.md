@@ -13,9 +13,9 @@ IBM Telco Customer Churn Dataset
 - Jupyter Notebook
 
 ## Key Insights
-- Month-to-month contracts have the highest churn rate
-- Higher monthly charges increase churn likelihood
-- Long-term contracts significantly improve retention
+- 26.5% of customers churned (1,869 of 7,043)
+- Month-to-month customers churned at 42.7%, compared with 11.3% (one-year) and 2.8% (two-year)
+- Churned customers had higher median monthly charges ($79.65) than retained customers ($64.43)
 
-## Conclusion
-The analysis provides actionable insights that can help businesses reduce churn by focusing on pricing strategies and contract types.
+## Recommendation
+- Encourage month-to-month customers to move to longer contracts through targeted offers
